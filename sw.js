@@ -1,5 +1,5 @@
 // Guarda la app en el iPhone para que abra sin internet. Los datos no pasan por aquí: están en localStorage.
-const VERSION = 'db98b3334d9c';   // la pone publicar.mjs: al cambiar, se descarga todo junto y se reemplaza lo anterior
+const VERSION = '9806163c3c7e';   // la pone publicar.mjs: al cambiar, se descarga todo junto y se reemplaza lo anterior
 const FILES = ['./', 'app.js', 'buzon.js', 'calc.js', 'demo.js', 'estilo.css', 'icono-180.png', 'icono-512.png', 'manifest.webmanifest'];
 const NAME = `partner-${VERSION}`;
 
