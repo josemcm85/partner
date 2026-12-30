@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Partner</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src https://script.google.com https://script.googleusercontent.com; form-action 'none'; base-uri 'none'">
+  <meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icono-180.png">
+  <link rel="icon" href="icono-180.png">
+  <link rel="stylesheet" href="estilo.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <main id="vista"></main>
+  <nav id="barra" aria-label="Secciones"></nav>
+  <dialog id="hoja" aria-labelledby="hoja-titulo">
+    <form method="dialog" novalidate>
+      <header>
+        <button type="button" id="cancelar">Cancelar</button>
+        <h2 id="hoja-titulo">Registrar</h2>
+        <button type="submit" id="guardar" class="fuerte">Guardar</button>
+      </header>
+      <label class="tipo"><span class="oculto">Tipo de registro</span> <select name="kind"></select></label>
+      <label class="monto"><span id="monto-texto">Monto</span>
+        <input name="amount" inputmode="decimal" autocomplete="off" placeholder="0" autofocus>
+      </label>
+      <p id="previa" aria-live="polite"></p>
+      <div class="lista campos">
+        <label data-campo="period">Quincena <select name="period"><option value="1">Primera</option><option value="2">Segunda</option></select></label>
+        <label data-campo="subtype">Tipo de ingreso <select name="subtype"></select></label>
+        <label data-campo="profile">Reparto <select name="profile"></select></label>
+        <label data-campo="currency">Moneda <select name="currency"><option value="USD">Dólares</option><option value="CRC">Colones</option></select></label>
+        <label data-campo="from"><span>Sale de</span> <select name="from"></select></label>
+        <label data-campo="to"><span>Llega a</span> <select name="to"></select></label>
+        <label data-campo="rate">Tipo de cambio <input name="rate" inputmode="decimal" autocomplete="off"></label>
+        <label data-campo="pay">Tipo de pago <select name="pay"><option value="ordinario">Cuota</option><option value="extraordinario">Abono</option></select></label>
+        <label data-campo="description">Descripción <input name="description" placeholder="Opcional" autocomplete="off" maxlength="120"></label>
+        <label data-campo="date">Fecha <input name="date" type="date"></label>
+      </div>
+      <p id="error" role="alert"></p>
+    </form>
+  </dialog>
+  <div id="aviso" role="status"></div>
+</body>
+</html>
